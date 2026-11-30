@@ -26,14 +26,22 @@ Each resource is its own repository. Pick the ones you want.
 | [**dps_inventory**](https://github.com/DPS-Enhanced/dps_inventory) | The inventory: worn gear, backpacks, armour plates, a shop cart, and a status panel that shows your own health and injuries on a body figure | Tested in game |
 | [**dps_welcome**](https://github.com/DPS-Enhanced/dps_welcome) | Loading screen with video or pictures, and a spawn screen with a camera over each spawn point | Tested in game |
 | [**dps_medical**](https://github.com/DPS-Enhanced/dps_medical) | Injuries on 15 body parts, bleeding, going down and dying. Crawl while downed. A call to medics when a player goes down. | Tested in game |
-| [**dps_core**](https://github.com/DPS-Enhanced/dps_core) | One set of calls for dispatch, vehicle keys, items, fuel and injuries, so a resource never names the script underneath | Tested in game |
-| [**dps_police**](https://github.com/DPS-Enhanced/dps_police) | Police for every law enforcement job: duty, cuffs, evidence, fines, impound, jail | Starts clean |
+| [**dps_core**](https://github.com/DPS-Enhanced/dps_core) | One set of calls for dispatch, vehicle keys, items, fuel, injuries, reports, department accounts and the HUD, so a resource never names the script underneath | Tested in game |
+| [**dps_hud**](https://github.com/DPS-Enhanced/dps_hud) | One HUD owns the screen. Scripts send it plain values through four slots: dial, readout, tracker, warning. Empty when you are fine. | Starts clean |
+| [**dps_chat**](https://github.com/DPS-Enhanced/dps_chat) | A command box and nothing else. No chat feed. `/me`, `/do` and `/try` show over heads. | Starts clean |
+| [**dps_police**](https://github.com/DPS-Enhanced/dps_police) | Police for every law enforcement job: duty, cuffs, evidence, impound, and fines paid into the department's account | Starts clean |
+| [**dps_jail**](https://github.com/DPS-Enhanced/dps_jail) | Jail. The server keeps the sentence: a prisoner cannot shorten it, walk out or fake an escape. | Starts clean |
 | [**dps_comms**](https://github.com/DPS-Enhanced/dps_comms) | Voice chat on the new Enhanced voice system: talking distance, radio, phone calls | Starts clean |
 | [**dps_jobs**](https://github.com/DPS-Enhanced/dps_jobs) | The DPS job list: police, medical, fire and justice, with ranks and pay | Starts clean |
-| [**dps_lib**](https://github.com/DPS-Enhanced/dps_lib) | The DPS look and a few helpers the other resources share | Starts clean |
+| [**dps_lib**](https://github.com/DPS-Enhanced/dps_lib) | The DPS look, short sounds, and a few helpers the other resources share | Tested in game |
 
 **Status.** *Tested in game* means it has been played on an Enhanced server. *Starts clean* means it
 loads on an Enhanced server with no errors, and has not been played yet.
+
+**One look.** Every screen follows one
+[design language](https://github.com/DPS-Enhanced/dps-enhanced/blob/main/docs/design-language.md):
+round, warm, quiet, and empty when nothing needs you. One HUD draws for every script, so the
+city feels like one place.
 
 **More are on the way.** We are moving the Del Perro Sands scripts to Enhanced one at a time:
 inventory with wearable bags, vehicle workshop, trains on a timetable, parking, fuel drive-offs,
