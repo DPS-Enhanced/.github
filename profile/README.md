@@ -43,6 +43,18 @@ loads on an Enhanced server with no errors, and has not been played yet.
 round, warm, quiet, and empty when nothing needs you. One HUD draws for every script, so the
 city feels like one place.
 
+<img width="100%" src="assets/look-hud.png" alt="The DPS HUD with every slot filled: a job line and readouts top left, small rings bottom left, warnings, speed, height and fuel bottom right"/>
+
+*[dps_hud](https://github.com/DPS-Enhanced/dps_hud), with every slot filled at once to show them
+all. In play it is nearly empty.*
+
+<img width="100%" src="assets/look-command-box.png" alt="The command box at the bottom of the screen with matching commands above it, and two bubbles over heads"/>
+
+*[dps_chat](https://github.com/DPS-Enhanced/dps_chat): a command box and nothing else, with
+`/me` and `/try` over heads.*
+
+*Both are the real pages drawn by the real code, over a drawn backdrop.*
+
 **More are on the way.** We are moving the Del Perro Sands scripts to Enhanced one at a time:
 inventory with wearable bags, vehicle workshop, trains on a timetable, parking, fuel drive-offs,
 shop clerks and owned shops, room building, pro racing, city worker, tow job and talking NPCs.
