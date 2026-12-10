@@ -17,6 +17,23 @@ Each resource is its own repository. Pick the ones you want.
 
 <br/>
 
+<table>
+<tr>
+<td align="center"><a href="https://github.com/DPS-Enhanced/dps_hud"><img height="150" src="https://raw.githubusercontent.com/DPS-Enhanced/dps_hud/main/docs/duty-dial-police.png" alt="The HUD on duty for police"/></a><br/>dps_hud</td>
+<td align="center"><a href="https://github.com/DPS-Enhanced/dps_inventory"><img height="150" src="https://raw.githubusercontent.com/DPS-Enhanced/dps_inventory/main/docs/item-details-slots.png" alt="Inventory slots with weight and levels"/></a><br/>dps_inventory</td>
+<td align="center"><a href="https://github.com/DPS-Enhanced/dps_spawn"><img height="150" src="https://raw.githubusercontent.com/DPS-Enhanced/dps_spawn/main/docs/character-screen.png" alt="The character screen"/></a><br/>dps_spawn</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/DPS-Enhanced/dps_lib"><img height="150" src="https://raw.githubusercontent.com/DPS-Enhanced/dps_lib/main/docs/context-menu.png" alt="A context menu"/></a><br/>dps_lib</td>
+<td align="center"><a href="https://github.com/DPS-Enhanced/dps_target"><img height="110" src="https://raw.githubusercontent.com/DPS-Enhanced/dps_target/main/docs/eye-hover.png" alt="The target eye with three choices"/></a><br/>dps_target</td>
+<td align="center"><a href="https://github.com/DPS-Enhanced/dps_hud"><img height="110" src="https://raw.githubusercontent.com/DPS-Enhanced/dps_hud/main/docs/hud-race.png" alt="The race dial"/></a><br/>dps_hud, race mode</td>
+</tr>
+</table>
+
+Pictures are from each resource's preview page. Each README has more.
+
+<br/>
+
 <img width="100%" src="assets/h-resources.svg" alt="Resources"/>
 
 </div>
