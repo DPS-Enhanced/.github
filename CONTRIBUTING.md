@@ -13,7 +13,7 @@ Thanks for helping. This guide is short on purpose. Read it once before your fir
    belongs to. Shared helpers go into `dps_lib`.
 4. **Built on Qbox.** Use `qbx_core` and Overextended (`ox_lib`, `oxmysql`, `ox_target`,
    `ox_inventory`). Do not add bridges for ESX or QBCore.
-5. **Every change goes through a pull request.** Nobody pushes straight to `main`.
+5. **Every change goes through a pull request.** Nobody pushes straight to the default branch.
 
 ## FiveM for GTAV Enhanced: what to watch for
 
@@ -36,9 +36,17 @@ The full list is on the Cfx page
 
 ## Where things live
 
-Every DPS resource is a folder in one repository,
-[DPS-Enhanced/dps-enhanced](https://github.com/DPS-Enhanced/dps-enhanced), under `resources/[dps]/`.
-Send pull requests there. We do not make a new repository for each resource.
+Every DPS resource has its own repository in the
+[DPS-Enhanced](https://github.com/DPS-Enhanced) organisation, for example
+[DPS-Enhanced/dps_police](https://github.com/DPS-Enhanced/dps_police). Send your pull request to the
+repository of the resource you are changing. Branch from that repository's default branch. Most use
+`main`, and a few use `enhanced`.
+
+[DPS-Enhanced/dps-enhanced](https://github.com/DPS-Enhanced/dps-enhanced) is the front door. It holds
+the install guide, the plans and the overlays for other projects' resources. Send changes to those
+there.
+
+On a server, the resources sit together in `resources/[dps]/`, as the layout below shows.
 
 ## Resource layout
 
